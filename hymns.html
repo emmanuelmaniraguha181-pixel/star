@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hymns – New Faith Gospel Church</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="jpg" href="c:\Users\USER\Downloads\files\Copilot_20260226_063825.png">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✝</span>
+        <div>
+          <span class="logo-title">New Faith</span>
+          <span class="logo-sub">Gospel Church</span>
+        </div>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="hymns.html" class="active">Hymns</a></li>
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn-donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner hymns-banner">
+      <div class="banner-overlay"></div>
+      <div class="banner-content">
+        <h1>Hymns & Worship Songs</h1>
+        <p>"Sing to the LORD, for He has done glorious things." — Isaiah 12:5</p>
+      </div>
+    </section>
+
+    <!-- HYMN SEARCH -->
+    <section class="hymn-search">
+      <div class="container">
+        <input type="text" id="hymnSearch" placeholder="Search hymns by title or keyword…" oninput="searchHymns()" />
+      </div>
+    </section>
+
+    <!-- HYMN CARDS -->
+    <section class="hymns-section">
+      <div class="container">
+        <h2 class="section-title">Classic Hymns</h2>
+        <div class="hymns-grid" id="hymnsGrid">
+
+          <article class="hymn-card" data-title="amazing grace">
+            <div class="hymn-number">01</div>
+            <h3>Amazing Grace</h3>
+            <p class="hymn-author">John Newton, 1779</p>
+            <div class="hymn-lyrics">
+              <p><em>Amazing grace! How sweet the sound<br/>That saved a wretch like me!<br/>I once was lost, but now am found;<br/>Was blind, but now I see.</em></p>
+              <p>'Twas grace that taught my heart to fear,<br/>And grace my fears relieved;<br/>How precious did that grace appear<br/>The hour I first believed.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card" data-title="how great thou art">
+            <div class="hymn-number">02</div>
+            <h3>How Great Thou Art</h3>
+            <p class="hymn-author">Carl Boberg, 1885</p>
+            <div class="hymn-lyrics">
+              <p><em>O Lord my God, when I in awesome wonder<br/>Consider all the worlds Thy hands have made,<br/>I see the stars, I hear the rolling thunder,<br/>Thy power throughout the universe displayed.</em></p>
+              <p>Then sings my soul, my Saviour God, to Thee:<br/>How great Thou art! How great Thou art!</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card" data-title="it is well with my soul">
+            <div class="hymn-number">03</div>
+            <h3>It Is Well With My Soul</h3>
+            <p class="hymn-author">Horatio Spafford, 1873</p>
+            <div class="hymn-lyrics">
+              <p><em>When peace like a river attendeth my way,<br/>When sorrows like sea billows roll;<br/>Whatever my lot, Thou hast taught me to say,<br/>It is well, it is well with my soul.</em></p>
+              <p>It is well, with my soul,<br/>It is well, it is well with my soul.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card" data-title="blessed assurance">
+            <div class="hymn-number">04</div>
+            <h3>Blessed Assurance</h3>
+            <p class="hymn-author">Fanny Crosby, 1873</p>
+            <div class="hymn-lyrics">
+              <p><em>Blessed assurance, Jesus is mine!<br/>Oh, what a foretaste of glory divine!<br/>Heir of salvation, purchase of God,<br/>Born of His Spirit, washed in His blood.</em></p>
+              <p>This is my story, this is my song,<br/>Praising my Saviour all the day long.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card" data-title="great is thy faithfulness">
+            <div class="hymn-number">05</div>
+            <h3>Great Is Thy Faithfulness</h3>
+            <p class="hymn-author">Thomas Chisholm, 1923</p>
+            <div class="hymn-lyrics">
+              <p><em>Great is Thy faithfulness, O God my Father;<br/>There is no shadow of turning with Thee;<br/>Thou changest not, Thy compassions, they fail not;<br/>As Thou hast been, Thou forever wilt be.</em></p>
+              <p>Great is Thy faithfulness! Great is Thy faithfulness!<br/>Morning by morning new mercies I see.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card" data-title="rock of ages">
+            <div class="hymn-number">06</div>
+            <h3>Rock of Ages</h3>
+            <p class="hymn-author">Augustus Toplady, 1763</p>
+            <div class="hymn-lyrics">
+              <p><em>Rock of Ages, cleft for me,<br/>Let me hide myself in Thee;<br/>Let the water and the blood,<br/>From Thy riven side which flowed.</em></p>
+              <p>Be of sin the double cure,<br/>Save from wrath and make me pure.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+        </div>
+
+        <!-- GOSPEL SECTION -->
+        <h2 class="section-title" style="margin-top:60px">Contemporary Gospel Songs</h2>
+        <div class="hymns-grid">
+
+          <article class="hymn-card gospel" data-title="way maker">
+            <div class="hymn-number">G1</div>
+            <h3>Way Maker</h3>
+            <p class="hymn-author">Sinach, 2015</p>
+            <div class="hymn-lyrics">
+              <p><em>You are here, moving in our midst<br/>I worship You, I worship You<br/>You are here, working in this place<br/>I worship You, I worship You.</em></p>
+              <p>Way maker, miracle worker, promise keeper,<br/>Light in the darkness — my God, that is who You are.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card gospel" data-title="goodness of god">
+            <div class="hymn-number">G2</div>
+            <h3>Goodness of God</h3>
+            <p class="hymn-author">Jenn Johnson / Bethel Music, 2019</p>
+            <div class="hymn-lyrics">
+              <p><em>I love You, Lord<br/>Oh, Your mercy never fails me<br/>All my days, I've been held in Your hands<br/>From the moment that I wake up until I lay my head.</em></p>
+              <p>I will sing of the goodness of God.<br/>All my life You have been faithful.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+          <article class="hymn-card gospel" data-title="oceans">
+            <div class="hymn-number">G3</div>
+            <h3>Oceans (Where Feet May Fail)</h3>
+            <p class="hymn-author">Hillsong United, 2013</p>
+            <div class="hymn-lyrics">
+              <p><em>You call me out upon the waters<br/>The great unknown where feet may fail<br/>And there I find You in the mystery<br/>In oceans deep, my faith will stand.</em></p>
+              <p>Spirit lead me where my trust is without borders,<br/>Let me walk upon the waters wherever You would call me.</p>
+            </div>
+            <button class="btn-outline" onclick="toggleLyrics(this)">Show Full Lyrics</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">✝</span>
+        <p>New Faith Gospel Church<br/><small>Spreading the Word, one soul at a time.</small></p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="hymns.html">Hymns</a>
+        <a href="sermons.html">Sermons</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2025 New Faith Gospel Church. Built with ❤️ and faith.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
